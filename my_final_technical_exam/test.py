@@ -6,7 +6,7 @@ data = (12, 25, 7, 18, 0, -2, 31, 10, 14, 9, 20)
 for i in data:
     hold = s.process_orders(i)
     if hold:
-        print(s.process_orders(i))
+        print(hold)
     
    
 print("\nPriority Queue (Front to Rear):")
